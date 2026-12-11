@@ -6,7 +6,7 @@ Render Showcase final output for GAMEDEV.
 **Creator:** BAYOS, ANDREA NELI (S01)
 **Video:** [VIDEO LINK](https://youtu.be/yRxkSj0ruCM)
 
-**Technical design document:** [https://docs.google.com/document/d/1X27-b7dlgz7MZtZ9sS_Ci23sBIC9HBjW4pAw0JzhlpI/edit?usp=sharing]
+**Technical design document:** [DOCUMENT LINK](https://docs.google.com/document/d/1X27-b7dlgz7MZtZ9sS_Ci23sBIC9HBjW4pAw0JzhlpI/edit?usp=sharing)
 
 ## About the scene
 
