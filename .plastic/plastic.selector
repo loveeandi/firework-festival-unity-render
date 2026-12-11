@@ -1,0 +1,4 @@
+repository "firework-festival-render 2026-12-10_15-01-30/firework-festival-render@18968498262125@cloud"
+  path "/"
+    br "/main"
+    co "/main"
